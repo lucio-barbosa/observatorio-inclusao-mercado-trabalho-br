@@ -1,4 +1,4 @@
-````markdown
+
 # 📊 Observatório de Inclusão e Mercado de Trabalho Brasileiro
 
 Pipeline de Engenharia de Dados para análise de empregabilidade, diversidade, inclusão social e desigualdade no mercado formal brasileiro.
@@ -237,4 +237,4 @@ https://github.com/lucio-barbosa/Lucio-Fabio-Engenheiro-de-Dados
 Email: engenheirodedadosluciofabio@gmail.com
 
 
-```
+
